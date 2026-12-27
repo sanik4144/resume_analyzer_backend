@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "start": "node init && node index.js"
+    "start": "node index.js"
   },
   "dependencies": {
     "@google/genai": "^1.48.0",
